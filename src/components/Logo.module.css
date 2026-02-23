@@ -1,0 +1,81 @@
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform var(--transition-fast);
+}
+
+.logo:hover {
+    transform: scale(1.03);
+    color: inherit;
+}
+
+.letterN {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--color-accent);
+    line-height: 1;
+    text-shadow: 0 0 20px var(--color-accent-glow);
+    position: relative;
+}
+
+.letterN::after {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: var(--radius-sm);
+    background: linear-gradient(135deg, var(--color-accent), transparent 70%);
+    opacity: 0.15;
+    z-index: -1;
+}
+
+.wordmark {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: var(--color-text-primary);
+}
+
+.sub {
+    font-size: 0.55rem;
+    font-weight: 400;
+    color: var(--color-text-muted);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* Size variants */
+.large .letterN {
+    font-size: 4rem;
+}
+
+.large .brand {
+    font-size: 2rem;
+}
+
+.large .sub {
+    font-size: 0.75rem;
+}
+
+.small .letterN {
+    font-size: 1.5rem;
+}
+
+.small .brand {
+    font-size: 0.8rem;
+}
+
+.small .sub {
+    font-size: 0.45rem;
+}
